@@ -1,0 +1,8 @@
+55f236aa9911f94ef467f8aebd63d696ff6d034c42a0499963d09c996de56d0b  ./include/crane_mock.h
+0958d03d72dd028754fd82180e54dc9d546961c2d85ae859c027929dac392a9f  ./include/module.modulemap
+03257df838de8d3b82b3caf034309dc4629c56a20322dc392874d3198ba8b3a7  ./native/macos-arm64/libcrane_mock.a
+7541000616d113729671bc71f9b2526fe093637c7623b11e9d4f3b401e88abcb  ./native/macos-x86_64/libcrane_mock.a
+25b74922723d25edf35c9c46ef243dc49c1c3c9d9f80fd26309bc5d934cfc8c3  ./native/linux-x86_64/libcrane_mock.a
+a53cd82024c664b36bc709fbdc46e5f0ad5deefd1a9e37aab53b662835b8fff6  ./native/linux-aarch64/libcrane_mock.a
+9c0316ecdd55b5bbc725f00e067976f547dd5f7098eb6e0afe30da43fbf52c0c  ./native/windows-x86_64/libcrane_mock.a
+1458119d39d5fab05faf2c107de2be7e7c8ed6c7e8a48e5eef56a768bbdddae0  ./native/windows-aarch64/libcrane_mock.a

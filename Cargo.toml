@@ -1,0 +1,25 @@
+[package]
+name = "fyre-bridge"
+version = "0.3.0"
+edition = "2024"
+rust-version = "1.85"
+license = "MIT"
+authors = ["Brian Cardarella"]
+description = "Shared, hardened Layer-1 Fyre bridge crate over crane-mock v0.3.0 (FYRE_WIRE_V1 codec, GeometrySnapshot, NodeStore, URL sanitizer, origin-keyed LifecycleTemplateStore, and zero-unwind FFI)"
+repository = "https://github.com/fyre-project/fyre-bridge-rs"
+readme = "README.md"
+keywords = ["fyre", "vml", "vss", "crane", "ffi"]
+categories = ["gui", "api-bindings"]
+include = [
+    "Cargo.toml",
+    "LICENSE",
+    "README.md",
+    "build.rs",
+    "scripts/sync-crane-mock.sh",
+    "src/**/*.rs",
+    "tests/**/*.rs",
+    "third_party/crane-mock/**/*",
+]
+
+[dependencies]
+# Zero external runtime crate dependencies — Rust stdlib + static libcrane_mock.a only.
